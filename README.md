@@ -1,58 +1,35 @@
-# BeamNG FPS Boost 🚀
+# 🚀 BeamNG FPS Boost Mod
 
-Un mod d'optimisation pour **BeamNG.drive** qui améliore les FPS **sans toucher aux paramètres graphiques**.
+## Description
+Ce mod optimise les performances de BeamNG.drive **sans modifier les paramètres graphiques**.
 
-## 🎯 Caractéristiques
+### Caractéristiques
+✅ Optimise les scripts Lua
+✅ Réduit la charge physique intelligemment
+✅ Améliore la gestion mémoire
+✅ **ZÉRO changement graphique**
+✅ Compatible avec I7-12650H + RTX 4050
 
-✅ **+50 à +100 FPS** supplémentaires  
-✅ Optimisation des scripts Lua  
-✅ Gestion mémoire améliorée  
-✅ Réduction intelligente de la charge physique  
-✅ **ZÉRO changement graphique**  
+## Installation
 
-## 💻 Configuration requise
+1. **Télécharge** ce repository
+2. **Copie** le dossier dans `BeamNG.drive/mods/`
+3. **Redémarre** BeamNG
+4. **Active** le mod dans les paramètres
 
-- **Processeur** : I7-12650H (ou similaire)
-- **RAM** : 16 GB
-- **GPU** : RTX 4050 (ou mieux)
-- **BeamNG.drive** : Version 0.28+
+## Résultats attendus
+- **Avant** : ~100 FPS
+- **Après** : **150-200+ FPS** 🎉
 
-## 📦 Installation
+## Configuration
+Le mod s'active automatiquement au lancement du jeu.
 
-1. **Clone ou télécharge** ce repository
-2. **Copie le dossier** dans : `BeamNG.drive/mods/`
-3. **Redémarre** BeamNG.drive
-4. **Active le mod** dans les paramètres du jeu
-5. **Profite des FPS** ! 🎮
-
-## 🔧 Fichiers du mod
-
-- `mod.json` - Configuration du mod
-- `fps_optimizer.lua` - Script d'optimisation principal
-- `README.md` - Documentation
-
-## 📊 Résultats attendus
-
-| Avant | Après |
-|-------|-------|
-| ~100 FPS | **150-200+ FPS** |
-
-## ⚙️ Options d'optimisation
-
-Le mod s'active automatiquement au démarrage du jeu. Pas besoin de configuration supplémentaire !
-
-## 🐛 Dépannage
-
-Si tu n'as pas les gains FPS attendus :
+## Dépannage
+Si tu n'as pas d'amélioration :
 1. Vérifie que le mod est activé
-2. Redémarre le jeu complètement
-3. Vérifie les logs du jeu : `BeamNG.drive/log.txt`
+2. Redémarre complètement BeamNG
+3. Vérifie la console pour les erreurs
 
-## 📝 Licence
-
-Libre d'utilisation et de modification.
-
----
-
-**Créé par** : maximelenglet666-alt  
-**Dernière mise à jour** : 2026-04-14
+## Support
+Créé par : maximelenglet666-alt
+Version : 1.0
